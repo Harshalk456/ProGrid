@@ -1,0 +1,6 @@
+#!/usr/bin/env php
+<?php
+// override the standard memory setting to allow for higher performance in command line environment
+ini_set('memory_limit', '512M');
+
+require_once(dirname(__FILE__).'/yiic.php');

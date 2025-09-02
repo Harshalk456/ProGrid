@@ -1,0 +1,65 @@
+-- change the existing database by adding new tables and changes existing ones
+-- update the database on version 1.1.2 to version 1.1.3
+-- remark: 
+-- Insert target cost values for 2021 as provider by Clements and Niels 
+-- Careful if such values already exist in the database
+
+INSERT INTO `kpi` (`id`,`shortname`, `name`, `description`, `category`, `unit`, `type`) VALUES 
+(202, 'KFAHe_Vaca', 'Vacation hours', 'Hours of vacation of own FTEs. Vacation hours of hired personnel are not to be recognized here.', 'GPR', 'h', ''),
+(203, 'KFAHe_Boro', '+/- shift other departments', 'Hours rendered to other departments or received from other departments.', 'GPR', 'h', ''),
+(204, 'KFAHe_Over', 'Overtime Hours', 'Worked overtime hours. All overtime hours are to be recognized regardless of whether they are paid or unpaid. Negative overtime is also possible, when overtime accounts are reduced. Overtime hours rendered by hired personnel are not to be recognized here.', 'GPR', 'h', ''),
+(205, 'KFAHe_Hire', 'Hired Personnel hours', 'Attendance  hours of FTE’s working based on an agreement with an external HR service provider or temporary employment agency in the respective period.', 'GPR', 'h', ''),
+(206, 'KFPHe_Outs', 'Outsourced Hours', 'These hours describe the production capacity which has been outsourced to external suppliers.', 'GPR', 'h', ''),
+(207, 'KFPHe_CCCo_Budget', 'Cost Center Cost Budget', 'The budgeted value for the cost center costs', 'GPR', 'LC', '');
+
+-- Provide a data set for all active plants in 2021
+INSERT INTO `plant_kpi` (`plants_id`, `year`, `month`, `kpi_id`, `value`) VALUES
+(1, 2021, 0, 159, 6757132827),
+(2, 2021, 0, 159, 1709390301),
+(3, 2021, 0, 159, 17310419496),
+(4, 2021, 0, 159, 2462284582),
+(5, 2021, 0, 159, 15173678415),
+(6, 2021, 0, 159, 7016309307),
+(7, 2021, 0, 159, 24156699910),
+(8, 2021, 0, 159, 21234557170),
+(11, 2021, 0, 159, 8010043490),
+(12, 2021, 0, 159, 7593387735),
+(15, 2021, 0, 159, 16847665114),
+(16, 2021, 0, 159, 2726807282),
+(18, 2021, 0, 159, 6092638141),
+(19, 2021, 0, 159, 7070497349),
+(20, 2021, 0, 159, 3239784009),
+(21, 2021, 0, 159, 1880645682),
+(22, 2021, 0, 159, 2682803091),
+(23, 2021, 0, 159, 8668124536),
+(24, 2021, 0, 159, 9735225820),
+(26, 2021, 0, 159, 5479789780),
+(27, 2021, 0, 159, 3602590974),
+(28, 2021, 0, 159, 6590195834),
+(29, 2021, 0, 159, 1717975644),
+(30, 2021, 0, 159, 351199473),
+(31, 2021, 0, 159, 3254236508),
+(32, 2021, 0, 159, 3857823625),
+(34, 2021, 0, 159, 1290330344),
+(36, 2021, 0, 159, 24992111866),
+(37, 2021, 0, 159, 62196866138),
+(38, 2021, 0, 159, 5387939088),
+(39, 2021, 0, 159, 6121382780),
+(40, 2021, 0, 159, 999550991),
+(41, 2021, 0, 159, 3096889384),
+(42, 2021, 0, 159, 6534629541),
+(43, 2021, 0, 159, 2182355664),
+(44, 2021, 0, 159, 4768710777),
+(45, 2021, 0, 159, 9443983737),
+(46, 2021, 0, 159, 3942719376),
+(47, 2021, 0, 159, 1374623637),
+(50, 2021, 0, 159, 7203014510),
+(51, 2021, 0, 159, 3179537989),
+(52, 2021, 0, 159, 7395303707),
+(53, 2021, 0, 159, 5866778401),
+(54, 2021, 0, 159, 1371696034),
+(55, 2021, 0, 159, 2677744461),
+(56, 2021, 0, 159, 15033507904),
+(57, 2021, 0, 159, 11163436009),
+(59, 2021, 0, 159, 1042631525),
+(60, 2021, 0, 159, 7250717145);

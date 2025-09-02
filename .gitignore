@@ -1,0 +1,26 @@
+# ignore development related folders 
+.vscode/
+sandbox/
+xdev/
+zdev/
+fbdms/
+images/icons/candidates/
+sqdip/
+
+# ignore temp folders, auto generated files, and confidential configuration files
+/index.php
+assets/
+protected/runtime
+protected/config/database*.php
+protected/config/cloud.php
+protected/config/sharepoint/
+protected/config/build
+protected/config/oauth*.php
+protected/extensions
+protected/extensions/az
+
+# exclude patters of temp, support, and data source files
+*.log
+*.db
+*.xlsx
+*.code-workspace
